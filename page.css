@@ -1,0 +1,396 @@
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+  
+
+}
+
+body {
+  color: #333;
+  font-weight: bold;
+  font-size: 20px;
+  
+ 
+  
+
+}
+
+
+
+.hero {
+
+   background: url(images/desktop/image-hero.jpg) center/cover no-repeat;
+  color: #fff;
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+
+}
+
+
+
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.logo {
+ font-size: 20px;
+  font-weight: 700;
+  
+
+}
+
+.logo1 h1{
+  font-size: 20px;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+
+}
+
+.nav-links {
+
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  
+
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  
+
+}
+
+.nav-links  :hover{
+    color: blue;
+}
+
+.btn :hover{
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 ;
+    background-color: black;
+  
+}
+
+
+
+
+
+.hero-text {
+  border: 2px solid #fff;
+  padding: 30px;
+  max-width: 400px;
+  margin: 100px 0 50px 0;
+
+}
+
+.hero-text h2 {
+
+  font-size: 2rem;
+  font-weight: 500;
+
+}
+
+.hero-text :hover{
+  transform: scale(1.05);
+   box-shadow: 0 8px 15px;
+   color: blue;
+
+}
+
+
+
+.next {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 80px 10%;
+  gap: 40px;
+
+}
+
+
+.next img{
+  border-radius: 10px;
+  width: 400px;
+  height: 300px;
+}
+
+.next-image {
+
+
+
+}
+
+
+
+.next-text {
+
+  max-width: 400px;
+  max-width: 500px;
+  border: 2px;
+  background-color: white;
+  padding: 15px;
+  margin-left: 23px;
+  position: relative;
+  bottom: -10vh;
+  left: -10vw;
+  
+
+}
+
+.next-text h3 {
+
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.see-all{
+    background: transparent;
+  border: 1px solid #000;
+  padding: 8px 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 5px;
+  margin-bottom: 150px;
+}
+
+button{
+    margin-left: 1100px;
+    transition: all 0.3s ease;
+}
+
+
+
+
+.creations-text{
+ display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: black;
+  font-size: 20px;
+  margin-left: 10;
+
+}
+
+
+  
+.creation {
+   position: relative;
+  overflow: hidden;
+
+}
+
+
+
+.creations{
+   
+     display: grid;
+ 
+}
+ 
+.creation span {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-weight: bold;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+}
+
+.pic-desktop{
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+ 
+
+ 
+ 
+}
+
+.pic-desktop img{
+  
+}
+
+
+.pic-desktop :hover{
+  
+ 
+}
+
+.pic-mobile{
+    display: none;
+}
+
+
+.nav-links1{
+  display: flex;
+  text-decoration: none;
+  color: white;
+  gap: 15px;
+  list-style: none;
+  font-size: 20px;
+}
+
+
+.nav-links1 a{
+  text-decoration: none;
+  color: white;
+  
+  
+}
+
+.nav-links1  :hover{
+  color: blue;
+}
+
+
+.socials  :hover{
+    color: blue;
+}
+
+.socials{
+  margin-left: 900px;
+ 
+  
+}
+
+
+footer {
+  background: black;
+  color: white;
+  padding: 40px 20px;
+  
+
+}
+
+.foot{
+  display: grid;
+}
+
+
+
+
+
+
+
+
+@media (max-width: 768px) {
+
+  .nav-links {
+    display: none;
+
+  }
+
+  .menu-icon {
+    display: block;
+
+  }
+
+  .hero-text {
+    margin-top: 120px;
+    max-width: 90%;
+
+  }
+
+  .next {
+    flex-direction: column;
+    text-align: center;
+
+  }
+
+  .next img {
+    width: 100%;
+
+  }
+
+  .creations-text{
+    text-align: center;
+    margin-left: 99px;
+    order: 1;
+  }
+
+
+  .btn{
+    order: 3;
+    
+   
+  }
+
+  .pic-desktop{
+    order: 2;
+    display: none;
+  }
+
+  .pic-mobile{
+    order: 2;
+    display: flex;
+    flex-direction: column;
+    
+    
+ }
+
+ .pic-mobile :hover{
+  transform: scale(1.05);
+ }
+
+ .pic-mobile img {
+  width: 100%;
+  height: 90%;
+  object-fit: cover;
+  border-radius: 5px;
+
+}
+
+  button{
+    margin-left: 180px;
+   
+    
+}
+
+.nav-links1{
+    display: grid;
+    list-style: none;
+   margin-left: 60px;
+  
+}
+
+.logo{
+   margin-left: 90px; 
+}
+
+.socials{
+    margin-left: 90px;
+    padding: 5px;
+  }
+.socials img{
+    width: 20px;
+  margin: 0 9px; 
+}
+  
+  
+}
+
+
+
+
